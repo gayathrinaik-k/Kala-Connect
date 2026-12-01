@@ -97,14 +97,3 @@ Note: Keep only the files that actually exist in your project. Add other pages, 
 - Add student feedback and instructor ratings.
 - Improve the mobile-friendly user interface.
 
-🎓 Project Type
-
-Computer Science and Engineering (CSE) Mini Project
-
-👩‍💻 Developed By
-
-KalaConnect Project Team
-
-📜 License
-
-This project is developed for educational purposes.
